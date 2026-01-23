@@ -4,7 +4,7 @@
 
 ## 👩‍💻 About Me
 
-Hey, I'm Kainath Ahmed. I am a 3rd year John Abbott College computer science student who loves to learn and will keep on pursuing my passion in university!
+Hey, I'm Kainath Ahmed. First year student at UOttawa.
 
 ## 📫 How to Reach Me
 
