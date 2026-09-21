@@ -4,7 +4,7 @@
 
 ## 👩‍💻 About Me
 
-Hey, I'm Kainath Ahmed. First year student at UOttawa.
+Hey, I'm Kainath Ahmed. Second year student at UOttawa.
 
 ## 📫 How to Reach Me
 
