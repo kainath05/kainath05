@@ -1,6 +1,8 @@
-# Hi, I'm Kainath Ahmed 👋
+# Hey, I'm Kainath Ahmed!
 
-Computer Science student at the University of Ottawa with a background in software development, artificial intelligence research, and automated software testing.
+Computer Science student at the University of Ottawa and
+published AI research co-author with a background in software
+development, LLM evaluation, and automated software testing.
 
 ## About Me
 
@@ -8,34 +10,60 @@ Computer Science student at the University of Ottawa with a background in softwa
 - DEC in Computer Science — John Abbott College
 - Former Research Assistant at McGill University's Computational Landscape Ecology Lab
 - Published co-author in LLM agent evaluation and benchmarking
-- Interested in AI security, software verification, cloud computing and reliable AI systems
+- Interested in AI security, software verification, cloud computing, and trustworthy AI systems
+- Seeking Summer 2027 software engineering, cloud computing, and AI research internships
 
 ## Research Publication
 
 **The Cloud-Based Geospatial Benchmark: Challenges and LLM Evaluation**
 
-TerraBytes 2025 Proceedings
+TerraBytes 2025 Proceedings | June 2025
 
-Research focused on evaluating LLM-based agents, automated code generation and execution-based feedback across 45 geospatial challenges.
+Research focused on evaluating LLM-based agents, automated
+code generation, and execution-based feedback across 45
+practical geospatial challenges.
 
 [Read the publication on OpenReview](https://openreview.net/forum?id=oaYShIy3Xe)
 
 ## Featured Projects
 
-- [Film-Goblin](https://github.com/kainath05/Film-Goblin) — Full-stack movie-tracking web application.
-- [MealMind](https://github.com/kainath05/MealMind) — AI-powered Android recipe generation application.
-- [CareerMatchmaker](https://github.com/kainath05/CareerMatchmaker) — API-integrated career recommendation platform.
+### [Film-Goblin](https://github.com/kainath05/Film-Goblin)
+
+Full-stack movie-tracking web application featuring user
+authentication, reviews, ratings, watchlists, and automated
+end-to-end testing.
+
+**Technologies:** TypeScript, Node.js, SQL, Docker, Playwright
+
+### [MealMind](https://github.com/kainath05/MealMind)
+
+AI-powered Android application that generates personalized
+recipes based on user preferences and dietary restrictions.
+
+**Technologies:** Kotlin, Android Studio, OpenAI API
+
+### [CareerMatchmaker](https://github.com/kainath05/CareerMatchmaker)
+
+API-integrated career recommendation platform developed
+during JAC Hacks 2024.
+
+**Technologies:** JavaScript, HTML, Node.js
 
 ## Technical Skills
 
-**Languages:** Java, Python, C#, JavaScript, TypeScript, Kotlin, SQL
+**Languages:** Java, Python, C#, JavaScript, TypeScript,
+Kotlin, SQL, Bash
+
+**Databases:** PostgreSQL, MySQL, SQLite
 
 **Tools:** Git, Docker, Node.js, GitHub, Jira
 
-**Interests:** AI agent evaluation, cybersecurity, cloud infrastructure, automated testing and software engineering.
+**Development:** REST APIs, Agile/Scrum, automated testing,
+object-oriented programming
 
 ## Current Goals
 
 - Develop expertise in cloud computing and software security.
 - Build automated AI agent evaluation and verification tools.
+- Gain industry experience in software engineering.
 - Pursue graduate research in trustworthy AI-enabled software systems.
