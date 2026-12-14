@@ -42,10 +42,18 @@ recipes based on user preferences and dietary restrictions.
 
 **Technologies:** Kotlin, Android Studio, OpenAI API
 
-### [CareerMatchmaker](https://github.com/kainath05/CareerMatchmaker)
+### [SafeStock](https://github.com/kainath05/safe_stock)
 
-API-integrated career recommendation platform developed
-during JAC Hacks 2024.
+Cloud-connected IoT warehouse and inventory management
+system featuring real-time monitoring, intrusion detection,
+asset tracking, and remote device control.
+
+Developed the security subsystem and Azure IoT Hub
+communication, enabling real-time telemetry and
+bidirectional communication with connected IoT devices.
+
+**Technologies:** C#, .NET MAUI, Azure IoT Hub, Firebase,
+Raspberry Pi, IoT Sensors
 
 **Technologies:** JavaScript, HTML, Node.js
 
