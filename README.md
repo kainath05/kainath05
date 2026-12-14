@@ -62,12 +62,18 @@ Raspberry Pi, IoT Sensors
 **Languages:** Java, Python, C#, JavaScript, TypeScript,
 Kotlin, SQL, Bash
 
-**Databases:** PostgreSQL, MySQL, SQLite
+**Cloud & IoT:** Microsoft Azure IoT Hub, Firebase,
+Raspberry Pi, IoT Systems
 
-**Tools:** Git, Docker, Node.js, GitHub, Jira
+**Databases:** PostgreSQL, MySQL, SQLite,
+Firebase Realtime Database
+
+**Frameworks:** .NET MAUI, Node.js
+
+**Tools:** Git, Docker, GitHub, Jira, Playwright
 
 **Development:** REST APIs, Agile/Scrum, automated testing,
-object-oriented programming
+object-oriented programming, real-time telemetry
 
 ## Current Goals
 
